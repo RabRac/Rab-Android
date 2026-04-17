@@ -1,0 +1,47 @@
+hello, hi, greetings
+happy, joyful, glad
+car, automobile, vehicle
+beautiful, lovely, pretty
+program, programmer, developer
+day, today, daytime
+world, earth, globe
+cold, chilly, freezing
+fine, well, okay
+made, created, built
+about, regarding, concerning
+email, mail, message
+free, no cost, complimentary
+use, utilize, employ
+copyright, rights, ownership
+north, south, east, west
+up, above, over
+down, below, under
+left, right, center
+what, which, who
+family, relatives, kin
+wish, hope, desire
+king, monarch, ruler
+judge, court, justice
+wife, spouse, partner
+husband, spouse, partner
+first, before, prior
+male, man, boy
+female, woman, girl
+change, alter, modify
+has, owns, possesses
+and, plus, also
+ask, inquire, question
+no, not, never
+get, obtain, acquire
+learn, study, understand
+technology, tech, innovation
+safe, secure, protected
+stop, halt, cease
+some, several, a few
+people, persons, humans
+give, provide, offer
+look, see, view
+born, delivered, came into the world
+march, walk, parade
+happy, joyful, glad
+open, unlocked, accessible

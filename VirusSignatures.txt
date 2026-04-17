@@ -1,0 +1,48 @@
+# VirusSignatures.txt
+# List of known malware, trojan, worm, and virus signatures (names or hashes)
+# This is a demonstration list. Real antivirus uses much more advanced detection.
+
+EICAR-Test-File
+ILOVEYOU
+MyDoom
+Sasser
+CodeRed
+Nimda
+Zeus
+CryptoLocker
+WannaCry
+Petya
+NotPetya
+Stuxnet
+Conficker
+Blaster
+Melissa
+Slammer
+StormWorm
+SpyEye
+Dridex
+Emotet
+Locky
+Cerber
+BadRabbit
+Ryuk
+TrickBot
+AgentTesla
+DarkComet
+PlugX
+Gh0st RAT
+BlackEnergy
+Tiny Banker Trojan
+Rovnix
+Ramnit
+Shylock
+Tinba
+Zbot
+Qakbot
+RedLine Stealer
+FormBook
+Remcos
+Nanocor
+NjRAT
+
+# Add more as needed. You can also use MD5/SHA256 hashes for real-world use.
